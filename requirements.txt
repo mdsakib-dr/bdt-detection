@@ -1,0 +1,22 @@
+# ─────────────────────────────────────────────────────────────────
+# requirements.txt — Bangladeshi Taka Note Detection API
+# Phase-2: REST API + Docker deployment
+# ─────────────────────────────────────────────────────────────────
+
+# Web framework & server
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12      # required for FastAPI File uploads
+
+# ML / Inference
+ultralytics==8.2.87           # YOLOv8 — matches Phase-1 training environment
+torch==2.3.1                  # CPU-only by default; see Dockerfile comment
+torchvision==0.18.1
+
+# Image processing
+Pillow==10.4.0
+opencv-python-headless==4.10.0.84   # headless = no GUI deps (smaller Docker image)
+
+# Utilities
+pydantic==2.8.2               # FastAPI data validation
+numpy==1.26.4

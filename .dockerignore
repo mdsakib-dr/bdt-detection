@@ -1,0 +1,34 @@
+# .dockerignore — exclude files that don't belong in the Docker image
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Version control
+.git/
+.gitignore
+
+# Development / IDE
+.vscode/
+.idea/
+*.ipynb
+*.ipynb_checkpoints/
+
+# Local virtual environment
+.venv/
+venv/
+env/
+
+# Test artefacts
+tests/
+*.log
+
+# Documentation source (already in README)
+docs/
+
+# Large training artefacts (not needed at runtime)
+runs/
+*.pt.bak

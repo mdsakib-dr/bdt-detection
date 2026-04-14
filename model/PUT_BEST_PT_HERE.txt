@@ -1,0 +1,18 @@
+PLACE YOUR TRAINED MODEL WEIGHTS HERE
+======================================
+
+Copy the `best.pt` file from your Phase-1 training output into this directory.
+
+Phase-1 training saves weights to:
+    taka_detection/yolov8n_taka/weights/best.pt
+
+Steps:
+1. Open your Phase-1 notebook in Google Colab
+2. Run all cells to retrain (or load from a previous run)
+3. Download `best.pt`:
+       from google.colab import files
+       files.download('taka_detection/yolov8n_taka/weights/best.pt')
+4. Place the downloaded file here as:
+       model/best.pt
+
+The API will fail with HTTP 500 if best.pt is not present.
